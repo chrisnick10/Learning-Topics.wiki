@@ -22,5 +22,5 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall")
 * CMAKE_BINARY_DIR: full path to top level of build tree and binary output folder
 * CMAKE_HOME_DIRECTORY: path to top of source tree
 * CMAKE_SOURCE_DIR: full path to top level of source tree
-*CMAKE_INCLUDE_PATH: path used to find file,path
+* CMAKE_INCLUDE_PATH: path used to find file,path
 
